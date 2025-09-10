@@ -1,0 +1,6 @@
+package aula_enum;
+
+public enum NomesPessoas {
+	ANNA, LUISA, LUIGI, YUMI, MAVY, IZA, MALU, BIA, SUZANE, MALENA, GABRIEL, DUDA, LUAN, ALICE, DULCE, LIVIA, HUGO, GUSTAVO, LUCCAS, LUIZ
+
+}
